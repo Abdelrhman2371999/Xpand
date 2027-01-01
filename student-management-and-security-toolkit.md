@@ -1,10 +1,13 @@
-# Student Management System & Cybersecurity Automation Project
+# Project 2: Student Management System and Security Toolkit
+
 ## Project Overview
+
 This project combines C programming fundamentals with Python automation skills to create two integrated systems: 
 1. A comprehensive **Student Management System in C** implementing data structures, algorithms, file handling, and user interfaces
 2. A **Cybersecurity Automation Toolkit in Python** featuring network scanners, security utilities, and automation scripts
 
 ## Project Architecture
+
 ```
 ┌────────────────────────────────────────────────────────────────────┐
 │                     DUAL-TECHNOLOGY PROJECT STACK                  │
@@ -38,6 +41,7 @@ This project combines C programming fundamentals with Python automation skills t
 ```
 
 ### System Specifications
+
 #### C Programming Component
 - **Language**: Pure C (ANSI C/C99)
 - **Application**: Console-based Student Management System
@@ -51,7 +55,9 @@ This project combines C programming fundamentals with Python automation skills t
 - **Output**: Python scripts and automation tools
 
 ## Part 1: C Programming - Student Management System
+
 ### Project Requirements
+
 #### 1.1 Structure Definition
 Define a `Student` structure with:
 - Student ID (integer)
@@ -93,7 +99,9 @@ Define a `Student` structure with:
 - [ ] Code documentation and comments
 
 ## Part 2: Python - Cybersecurity Automation Toolkit
+
 ### Project Requirements
+
 #### 2.1 Security Utilities
 1. **Password Strength Checker**
    - Validate password criteria
@@ -137,6 +145,7 @@ Define a `Student` structure with:
 - [ ] Function-based modular design
 
 ## Project Timeline (1 Week)
+
 ### Day 1-2: Planning & Setup
 - Review project requirements
 - Set up development environment
@@ -160,7 +169,9 @@ Define a `Student` structure with:
 - Final submission preparation
 
 ## Software Requirements Specification (SRS)
+
 ### 1. Functional Requirements
+
 #### C System Requirements:
 1. **Data Input**
    - Accept student data with validation
@@ -199,6 +210,7 @@ Define a `Student` structure with:
    - Process management
 
 ### 2. Non-Functional Requirements
+
 #### Performance:
 - C application: Response time < 2 seconds for all operations
 - Python scripts: Efficient execution for network scanning
@@ -226,6 +238,7 @@ Define a `Student` structure with:
 - No database systems (file-based storage only)
 
 ## Deliverables
+
 ### 1. C Programming Deliverables
 - Complete Student Management System source code
 - Executable application
@@ -249,6 +262,7 @@ Define a `Student` structure with:
 - Source code with comprehensive comments
 
 ## Grading Rubric
+
 | **Category** | **C Points** | **Python Points** | **Total** |
 |-------------|--------------|-------------------|-----------|
 | **Code Quality** | 15 | 10 | 25 |
@@ -260,6 +274,7 @@ Define a `Student` structure with:
 | **Total** | **60** | **40** | **100** |
 
 ## Submission Guidelines
+
 ### File Structure:
 ```
 project/
@@ -289,6 +304,7 @@ project/
 - Submission deadline: 1 week from assignment date
 
 ## Important Notes
+
 1. **Academic Integrity**: All code must be your original work
 2. **Code Comments**: Comprehensive comments explaining logic
 3. **Testing**: Include test cases and validation
@@ -296,6 +312,7 @@ project/
 5. **Questions**: Ask for clarification early if needed
 
 ## Success Criteria
+
 - C application compiles without errors/warnings
 - All menu options function correctly
 - Python scripts execute without errors
@@ -305,6 +322,7 @@ project/
 - Documentation is comprehensive
 
 ## Getting Help
+
 - Review provided presentation materials
 - Consult C and Python reference documentation
 - Test incrementally as you develop
